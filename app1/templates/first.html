@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product List</title>
+</head>
+<body>
+    <h1>Available Products</h1>
+    <ul>
+        {% load static %}
+        {% for product in products %}
+        <li>{{ product.name }} – ₹{{ product.price }} </li>
+        <img src="{% static 'products/' %}{{ product.picture }}" alt="{{ product.name }}">
+        {% endfor %}
+    </ul>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>{% block title %}my website{% endblock%}</title>
+</head>
+<body>
+    <header>
+        <h1>Site Header</h1>
+        {% block navbar %}
+        <nav>Home|About|Contact</nav>
+        {% endblock %}
+    </header>
+    <main>
+        {% block content %}
+        <p>Welcome to my website!</p>
+        {% endblock %}
+    </main>
+    <footer>
+        <p>&copy; 2025 My Website</p>
+    </footer>
+</body>
+</html>
